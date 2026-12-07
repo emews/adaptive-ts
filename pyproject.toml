@@ -12,6 +12,7 @@ dependencies = [
     "numpy",
     "hetgpy",
     "nflows",
+    "numba",
     "matplotlib",
     "pandas",
     "scikit-learn"
