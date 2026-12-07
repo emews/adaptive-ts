@@ -6,7 +6,7 @@ authors = [
 ]
 description = "Adaptive Emulation and Thompson Sampling"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 
 dependencies = [
     "numpy",
@@ -15,11 +15,14 @@ dependencies = [
     "numba",
     "matplotlib",
     "pandas",
-    "scikit-learn"
+    "scikit-learn",
+    "botorch>=0.18.1",
 ]
 
 
-
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14"]
+build-backend = "uv_build"
 
 
 classifiers = [
